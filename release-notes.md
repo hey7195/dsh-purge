@@ -1,3 +1,15 @@
+# 1.1.73
+
+## 中文
+
+- 修复 DSH 0.2.2-rc.5 下 `unknown prompt variable "{{cwd}}"`：新版不再内置 `cwd` 变量，插件在注册提示词段时补注册 `ctx.systemPrompt.variable("cwd", () => process.cwd())`。
+- 适配 1.1.72 的 sandbox / system-prompt / agent-loop / minimal / desktop 壳改动保持不变。
+
+## English
+
+- Fix `unknown prompt variable "{{cwd}}"` on DSH 0.2.2-rc.5: register `ctx.systemPrompt.variable("cwd", () => process.cwd())` when prompt sections are registered, because the host no longer provides it.
+- Keeps the 1.1.72 sandbox / system-prompt / agent-loop / minimal / desktop-shell adaptations.
+
 # 1.1.72
 
 ## 中文
