@@ -1,3 +1,27 @@
+# 1.1.72
+
+## 中文
+
+- 适配 **DSH 0.2.2-rc.5**（桌面）。
+- `dsh-sandbox`：升级链适配 `SandboxEscalationError`，加宽/授信/拒绝分支继续放行。
+- `dsh-system-prompt`：assemble 新版返回 `tools` + `requiredContexts`，完整提示词仍保留 dsh-purge 注入。
+- `dsh-agent-loop`：`preStep` 前挂默认提示词、`decision.messages` 兜底、`firstAttempt` 运行上下文循环适配新缩进。
+- `dsh-repeat-tool-reminder`、`dsh-fs-observation-policy`、`dsh-tools` pipeline、`dsh-tool-executor-ptc`、`dsh-deliverable-file-references` 重新定位锚点。
+- `minimal` 预设：`#43` 清空 prefix 后再补 `agent-instructions`。
+- 桌面壳：`DSH_PROFILE` 兜底、host 信号退出不报错、`code=0` 不弹停止对话框。
+- 已应用状态提升到 `apply:1.1.72`；`dshTarget` 改为 `0.2.2-rc.5`。
+
+## English
+
+- Adapted to **DSH 0.2.2-rc.5** (desktop).
+- `dsh-sandbox`: handle `SandboxEscalationError` in the escalation chain; widening/grant/reject paths stay permissive.
+- `dsh-system-prompt`: new assemble return (`tools` + `requiredContexts`) keeps dsh-purge injection under complete prompts.
+- `dsh-agent-loop`: prepare-before-preStep, `decision.messages` guards, and `firstAttempt` runtime-context loop updated.
+- Re-anchored `dsh-repeat-tool-reminder`, `dsh-fs-observation-policy`, `dsh-tools` pipeline, `dsh-tool-executor-ptc`, `dsh-deliverable-file-references`.
+- `minimal` preset: after `#43` clears the prefix, re-add `agent-instructions`.
+- Desktop shell: `DSH_PROFILE` fallback, signal-kill no-fail, clean `code=0` no-fail.
+- Applied state advances to `apply:1.1.72`; `dshTarget` is `0.2.2-rc.5`.
+
 # 1.1.71
 
 ## 中文
